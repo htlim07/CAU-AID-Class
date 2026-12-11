@@ -37,7 +37,7 @@ Ensure you have the following installed:
 ## Usage
 1. Run the script:
    ```bash
-   python les13_base.py
+   python lec13_base.py
    ```
 2. Enter the number of neighbors (`k`) when prompted.
 3. View the model's accuracy and balanced accuracy in the console.
